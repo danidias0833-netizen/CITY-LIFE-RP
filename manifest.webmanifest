@@ -1,0 +1,12 @@
+{
+  "name": "CITY LIFE RP",
+  "short_name": "CITY LIFE RP",
+  "description": "Protótipo de mundo aberto 3D com quinta, cidade e leilões.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#101820",
+  "theme_color": "#101a25",
+  "icons": []
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101a25"><meta name="description" content="CITY LIFE RP — protótipo de mundo aberto 3D">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+  <title>CITY LIFE RP — Protótipo</title>
+</head>
+<body>
+  <div id="game"></div>
+  <header class="topbar"><div><div class="logo">CITY LIFE <span>RP</span></div><div class="region" id="region">CENTRO DA CIDADE</div></div><div class="stats"><span>€ <b id="money">2 500</b></span><span>☀ 14:32</span><button id="installBtn" hidden>Instalar</button></div></header>
+  <div class="left-panel"><div class="panel-title">TELEFONE</div><button data-action="map">🗺️ Mapa</button><button data-action="jobs">💼 Empregos</button><button data-action="inventory">🎒 Inventário</button><button data-action="group">👥 Grupo</button></div>
+  <div class="right-panel"><div class="panel-title">ESTADO</div><div>Energia <b>92%</b></div><div class="meter"><i style="width:92%"></i></div><div>Fome <b>78%</b></div><div class="meter orange"><i style="width:78%"></i></div><div class="small">Jogadores: <b id="players">1</b> (simulação)</div></div>
+  <div id="notice" class="notice">Bem-vindo à cidade. Explora e aproxima-te dos locais de interação.</div>
+  <div class="bottom"><div class="controls-hint">WASD / setas para andar · E para interagir · Arrasta para rodar a câmara</div><div class="actions"><button id="interact">INTERAGIR</button><button id="jump">SALTAR</button></div></div>
+  <div id="touchpad" aria-label="Controlos tácteis"><div id="stick"><span></span></div></div>
+  <div id="modal" class="modal" hidden><div class="modal-card"><button class="close" id="close">✕</button><div class="panel-title" id="modalTitle">CIDADE</div><div id="modalBody"></div></div></div>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="game.js"></script>
+  <script>if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js');</script>
+</body></html>
